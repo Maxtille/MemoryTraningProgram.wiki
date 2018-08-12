@@ -1,0 +1,2 @@
+Le jeu des films quant à lui contient deux difficultés, en mode facile il s'agit de trouver le nom du réalisateur sur base du titre du film, en mode difficile il vous sera également demander l'année de production du film. Lorsque vous répondez faux le programme vous propose de voir la réponse avant de continuer. 
+Les films listés sont des films cultes depuis les années 10 jusqu'à aujourd'hui.
