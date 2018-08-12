@@ -1,0 +1,1 @@
+simple menu permettant de changer quelques options comme la difficulté du mode film par exemple
